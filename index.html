@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CapacitaPro | Treinamento de Vendas e Atendimento</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- 1. Header -->
+    <header class="fixed w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-600 flex items-center gap-2">
+                <i class="fas fa-graduation-cap"></i>
+                <span>CapacitaPro</span>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8 items-center text-sm font-medium text-slate-600">
+                <a href="#sobre" class="hover:text-blue-600 transition">Sobre</a>
+                <a href="#conteudo" class="hover:text-blue-600 transition">Conteúdo</a>
+                <a href="#metodologia" class="hover:text-blue-600 transition">Metodologia</a>
+                <a href="#publico" class="hover:text-blue-600 transition">Público</a>
+                <a href="#contato" class="hover:text-blue-600 transition">Contato</a>
+                <a href="#" class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700 transition shadow-lg shadow-blue-200">
+                    Começar Treinamento
+                </a>
+            </div>
+            
+            <!-- Mobile Menu Icon -->
+            <div class="md:hidden text-2xl">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="pt-32 pb-20 lg:pt-48 lg:pb-32 px-6">
+        <div class="container mx-auto flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-1/2 text-center lg:text-left">
+                <h1 class="text-4xl lg:text-6xl font-bold text-slate-900 leading-tight mb-6">
+                    Capacite sua equipe para <span class="text-blue-600">vender melhor</span> e oferecer atendimento de excelência
+                </h1>
+                <p class="text-lg text-slate-600 mb-10 lg:pr-20">
+                    Treinamento prático em técnicas de vendas, customer success e experiência do cliente, com conteúdo aplicável ao dia a dia profissional.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="#" class="bg-blue-600 text-white px-8 py-4 rounded-lg font-bold hover:bg-blue-700 transition text-center">
+                        Começar treinamento
+                    </a>
+                    <a href="#conteudo" class="border-2 border-slate-200 text-slate-700 px-8 py-4 rounded-lg font-bold hover:bg-slate-50 transition text-center">
+                        Conhecer o conteúdo
+                    </a>
+                </div>
+            </div>
+            <div class="lg:w-1/2 mt-12 lg:mt-0">
+                <div class="relative">
+                    <div class="absolute -top-4 -left-4 w-72 h-72 bg-blue-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+                    <div class="absolute -bottom-8 -right-4 w-72 h-72 bg-indigo-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=800" alt="Treinamento Corporativo" class="relative rounded-2xl shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Seção de Benefícios -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Por que escolher nosso treinamento?</h2>
+                <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div class="p-8 bg-slate-50 rounded-xl hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-blue-600 text-white rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Aumento de Performance</h3>
+                    <p class="text-slate-600 text-sm">Técnicas validadas para acelerar o fechamento de negócios e bater metas.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-8 bg-slate-50 rounded-xl hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-blue-600 text-white rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Experiência do Cliente</h3>
+                    <p class="text-slate-600 text-sm">Foco total na jornada do cliente para criar conexões reais e duradouras.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="p-8 bg-slate-50 rounded-xl hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-blue-600 text-white rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-users-check"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Fidelização e Retenção</h3>
+                    <p class="text-slate-600 text-sm">Reduza o churn e transforme clientes em advogados da sua marca.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="p-8 bg-slate-50 rounded-xl hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-blue-600 text-white rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Desenvolvimento Profissional</h3>
+                    <p class="text-slate-600 text-sm">Capacitação contínua para manter a equipe motivada e atualizada.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Sobre o Programa -->
+    <section id="sobre" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800" alt="Equipe em treinamento" class="rounded-2xl shadow-lg">
+                </div>
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl font-bold text-slate-900 mb-6">Sobre o Programa</h2>
+                    <p class="text-slate-600 text-lg leading-relaxed mb-6">
+                        Este programa educacional foi desenvolvido para capacitar profissionais de vendas e atendimento a lidar com os desafios reais do relacionamento com clientes. 
+                    </p>
+                    <p class="text-slate-600 text-lg leading-relaxed">
+                        O treinamento combina teoria objetiva, aplicação prática e interação entre participantes, permitindo que o aprendizado seja rapidamente aplicado no ambiente de trabalho. Nosso foco é transformar conhecimento em resultados tangíveis.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Conteúdo do Treinamento -->
+    <section id="conteudo" class="py-20 bg-slate-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Estrutura do Treinamento</h2>
+                <p class="text-slate-400">Três pilares fundamentais para a excelência comercial</p>
+            </div>
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Módulo 1 -->
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700">
+                    <div class="text-blue-400 text-3xl mb-4"><i class="fas fa-handshake"></i></div>
+                    <h3 class="text-xl font-bold mb-6">Módulo 1: Técnicas de Vendas</h3>
+                    <ul class="space-y-3 text-slate-300">
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Venda consultiva</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Identificação de necessidades</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Técnicas de negociação</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Gestão de objeções</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Fechamento de vendas</li>
+                    </ul>
+                </div>
+                <!-- Módulo 2 -->
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700">
+                    <div class="text-blue-400 text-3xl mb-4"><i class="fas fa-rocket"></i></div>
+                    <h3 class="text-xl font-bold mb-6">Módulo 2: Customer Success</h3>
+                    <ul class="space-y-3 text-slate-300">
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Jornada do cliente</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Estratégias de retenção</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Fidelização de clientes</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Upsell e cross-sell</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Monitoramento de satisfação</li>
+                    </ul>
+                </div>
+                <!-- Módulo 3 -->
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700">
+                    <div class="text-blue-400 text-3xl mb-4"><i class="fas fa-headset"></i></div>
+                    <h3 class="text-xl font-bold mb-6">Módulo 3: Atendimento</h3>
+                    <ul class="space-y-3 text-slate-300">
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Comunicação empática</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Escuta ativa</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Gestão de conflitos</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Resolução de problemas</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check text-blue-500 text-xs"></i> Experiência do Cliente (CX)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Metodologia -->
+    <section id="metodologia" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Metodologia de Aprendizagem</h2>
+                <p class="text-slate-600">Um formato dinâmico desenhado para o profissional moderno</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-2xl mx-auto mb-4 italic font-bold">GAME</div>
+                    <h4 class="font-bold mb-2">Quizzes e Avaliações</h4>
+                    <p class="text-sm text-slate-600">Reforço de aprendizado ao final de cada módulo.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-2xl mx-auto mb-4 italic font-bold">PÍRULAS</div>
+                    <h4 class="font-bold mb-2">Vídeos e Podcasts</h4>
+                    <p class="text-sm text-slate-600">Vídeos e áudios curtos e práticos de até 2 minutos.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-2xl mx-auto mb-4 italic font-bold">CASES</div>
+                    <h4 class="font-bold mb-2">Casos Práticos</h4>
+                    <p class="text-sm text-slate-600">Aplicação em situações reais com feedback.</p>
+                </div>
+                <div class="text-center p-6">
+                    <div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center text-2xl mx-auto mb-4 italic font-bold">FÓRUM</div>
+                    <h4 class="font-bold mb-2">Grupos de Discussão</h4>
+                    <p class="text-sm text-slate-600">Troca de experiências entre os alunos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Aplicação Prática -->
+    <section class="py-20 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="bg-blue-600 rounded-3xl p-10 lg:p-16 text-white flex flex-col lg:flex-row items-center gap-10">
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6">Aprendizado na Prática</h2>
+                    <p class="text-blue-100 mb-8 text-lg">O conhecimento só tem valor quando aplicado. Veja o que os alunos desenvolvem:</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-4"><span class="w-2 h-2 bg-white rounded-full"></span> Simulações reais de atendimento</li>
+                        <li class="flex items-center gap-4"><span class="w-2 h-2 bg-white rounded-full"></span> Role-play de negociação complexa</li>
+                        <li class="flex items-center gap-4"><span class="w-2 h-2 bg-white rounded-full"></span> Resolução de crises e reclamações</li>
+                        <li class="flex items-center gap-4"><span class="w-2 h-2 bg-white rounded-full"></span> Criação de réguas de relacionamento</li>
+                    </ul>
+                </div>
+                <div class="lg:w-1/2 flex justify-center">
+                    <i class="fas fa-laptop-code text-[150px] opacity-20"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Público-Alvo -->
+    <section id="publico" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Para quem é este treinamento?</h2>
+                <p class="text-slate-600">Ideal para quem busca excelência no relacionamento com o cliente</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="px-6 py-3 bg-slate-100 rounded-full text-slate-700 font-medium">Profissionais de Vendas</span>
+                <span class="px-6 py-3 bg-slate-100 rounded-full text-slate-700 font-medium">Equipes de Atendimento</span>
+                <span class="px-6 py-3 bg-slate-100 rounded-full text-slate-700 font-medium">Customer Success</span>
+                <span class="px-6 py-3 bg-slate-100 rounded-full text-slate-700 font-medium">Gestores Comerciais</span>
+                <span class="px-6 py-3 bg-slate-100 rounded-full text-slate-700 font-medium">Empreendedores</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. CTA Section -->
+    <section class="py-20 gradient-bg text-white text-center">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl lg:text-4xl font-bold mb-8">Transforme sua equipe em especialistas em relacionamento com clientes.</h2>
+            <p class="text-xl text-slate-300 mb-10 max-w-2xl mx-auto">Invista no maior ativo da sua empresa: as pessoas que falam com seus clientes todos os dias.</p>
+            <a href="#" class="bg-white text-blue-900 px-10 py-5 rounded-lg font-bold text-lg hover:bg-slate-100 transition shadow-xl inline-block">
+                Acessar o treinamento agora
+            </a>
+        </div>
+    </section>
+
+    <!-- 10. Footer -->
+    <footer id="contato" class="bg-white pt-16 pb-8 border-t border-slate-100">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="text-2xl font-bold text-blue-600 flex items-center gap-2 mb-6">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>CapacitaPro</span>
+                    </div>
+                    <p class="text-slate-500 text-sm">Capacitação corporativa de alto impacto para resultados reais em vendas e fidelização.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Navegação</h4>
+                    <ul class="space-y-4 text-sm text-slate-600">
+                        <li><a href="#sobre" class="hover:text-blue-600">Sobre o Programa</a></li>
+                        <li><a href="#conteudo" class="hover:text-blue-600">Conteúdo</a></li>
+                        <li><a href="#metodologia" class="hover:text-blue-600">Metodologia</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Contato</h4>
+                    <ul class="space-y-4 text-sm text-slate-600">
+                        <li><i class="fas fa-envelope mr-2"></i> contato@CapacitaPro.com.br</li>
+                        <li><i class="fas fa-phone mr-2"></i> (11) 4004-0000</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Siga-nos</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-blue-600 hover:text-white transition"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-blue-600 hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-blue-600 hover:text-white transition"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-slate-100 text-center text-slate-400 text-xs">
+                &copy; 2023 CapacitaPro - Plataforma Educacional Corporativa. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
